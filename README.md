@@ -85,7 +85,11 @@ Exploring energy-efficient on-chip learning for spiking neural networks (SNNs), 
 
 I am interested in software engineering and site reliability engineering internship opportunities, technical collaboration and continuous learning.
 
-[LinkedIn](https://www.linkedin.com/in/rayid-hussain-32a2b726a/) · [GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/)
+[LinkedIn](https://www.linkedin.com/in/rayid-hussain-32a2b726a/) · [GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/) 
+
+## CV
+
+[View / Download My CV]([./assets/CV.pdf](https://github.com/Raygit2024/Raygit2024/blob/main/Rayid_Hussain.pdf))
 
 ---
 
