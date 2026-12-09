@@ -20,12 +20,11 @@ Undergraduate, 2021/2022 intake (A/L-2021)
 
 | Area | Technologies and concepts |
 | --- | --- |
-| Programming | Java, Python, C, C++, JavaScript, SQL |
+| Programming | Java, Python, C, JavaScript, SQL |
 | Backend development | Spring Boot, Spring Data JPA, Hibernate, REST APIs, WebClient, Node.js, Express.js |
 | Distributed systems | Apache Kafka, Netflix Eureka, Spring Cloud LoadBalancer, microservices, synchronous and asynchronous communication |
 | Databases | MySQL, InfluxDB |
-| Cloud & development tools | AWS IoT Core, Amazon EC2, Amazon RDS, Docker, Linux, Maven, Git, GitHub, Postman |
-| Web development | React, HTML, CSS |
+| Cloud & development tools | AWS IoT Core, Docker, Linux, Maven, Git, GitHub, Postman |
 | Embedded systems & IoT | ESP32, ESP-NOW, MQTT, AVR, Arduino, sensor and actuator interfacing |
 | Engineering fundamentals | OOP, SOLID principles, design patterns, concurrency, networking and layered architecture |
 
