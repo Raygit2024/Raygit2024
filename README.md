@@ -5,9 +5,6 @@
 University of Peradeniya, Sri Lanka
 
 ## About Me
-
-I am a Computer Engineering undergraduate interested in building reliable software systems and understanding how they work, from hardware and operating systems to backend services and cloud infrastructure.
-
 My practical experience includes Java-based microservices, REST APIs, event-driven communication, IoT connectivity and database integration. I am currently developing my skills in software engineering, cloud-native systems and site reliability engineering (SRE).
 
 ## Education & Research
@@ -75,7 +72,7 @@ My contributions included:
 
 I am interested in software engineering and site reliability engineering internship opportunities, technical collaboration and continuous learning.
 
-[GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/)
+[GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/) · [LinkedIn](https://www.linkedin.com/in/rayid-hussain-32a2b726a/)
 
 ---
 
