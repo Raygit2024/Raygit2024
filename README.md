@@ -1,20 +1,22 @@
 # Hi, I'm Rayid Hussain
 
-**Computer Engineering Undergraduate**
+**Computer Engineering Undergraduate | Backend Development | Distributed Systems**
 
 University of Peradeniya, Sri Lanka
 
 ## About Me
+
+I am a Computer Engineering undergraduate interested in building reliable software systems and understanding how they work, from hardware and operating systems to backend services and cloud infrastructure.
+
 My practical experience includes Java-based microservices, REST APIs, event-driven communication, IoT connectivity and database integration. I am currently developing my skills in software engineering, cloud-native systems and site reliability engineering (SRE).
 
-## Education & Research
+## Education
 
 **University of Peradeniya — Computer Engineering**  
-Undergraduate, 2021/2022 intake (A/L-2021)
+Undergraduate, 2021 intake  
+**GPA: 3.54/4.00**
 
 - Academic foundations: Data Structures and Algorithms, Object-Oriented Programming, Software Engineering, Operating Systems, Computer Networks, Computer Architecture and Machine Learning.
-- Final-year research: Effective on-chip learning for spiking neural networks on neuromorphic hardware, with a focus on energy-efficient learning and configurable learning architectures.
-- Research group: [PeraMorphIQ](https://peramorphiq.ce.pdn.ac.lk/people.html).
 
 ## Technical Skills
 
@@ -25,7 +27,7 @@ Undergraduate, 2021/2022 intake (A/L-2021)
 | Distributed systems | Apache Kafka, Netflix Eureka, Spring Cloud LoadBalancer, microservices, synchronous and asynchronous communication |
 | Databases | MySQL, InfluxDB |
 | Cloud & development tools | AWS IoT Core, Docker, Linux, Maven, Git, GitHub, Postman |
-| Embedded systems & IoT | ESP32, ESP-NOW, MQTT, AVR, Arduino, sensor and actuator interfacing |
+| Embedded systems & IoT | ESP32, ESP-NOW, MQTT, AVR |
 | Engineering fundamentals | OOP, SOLID principles, design patterns, concurrency, networking and layered architecture |
 
 ## Featured Projects
@@ -60,6 +62,18 @@ My contributions included:
 
 [Project website](https://cepdnaclk.github.io/e21-3yp-CluckNet/)
 
+## Research Project
+
+### Effective On-Chip Learning for Spiking Neural Networks on Neuromorphic Hardware
+
+*Final-year research — Ongoing*
+
+Exploring energy-efficient on-chip learning for spiking neural networks (SNNs), with an emphasis on online learning in resource-constrained neuromorphic hardware and configurable architectures that can support multiple learning rules.
+
+**Research areas:** Neuromorphic computing, spiking neural networks, on-chip learning and hardware-efficient learning architectures.
+
+[Research group — PeraMorphIQ](https://peramorphiq.ce.pdn.ac.lk/people.html)
+
 ## Currently Exploring
 
 - Cloud-native backend development, service reliability and fault tolerance.
@@ -71,7 +85,7 @@ My contributions included:
 
 I am interested in software engineering and site reliability engineering internship opportunities, technical collaboration and continuous learning.
 
-[GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/) · [LinkedIn](https://www.linkedin.com/in/rayid-hussain-32a2b726a/)
+[LinkedIn](https://www.linkedin.com/in/rayid-hussain-32a2b726a/) · [GitHub](https://github.com/Raygit2024) · [CluckNet project](https://cepdnaclk.github.io/e21-3yp-CluckNet/)
 
 ---
 
