@@ -89,7 +89,7 @@ I am interested in software engineering and site reliability engineering interns
 
 ## CV
 
-[View / Download My CV]([./Rayid_Hussain.pdf)
+[View / Download My CV](./Rayid_Hussain.pdf)
 
 ---
 
